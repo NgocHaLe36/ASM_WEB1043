@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diamond Shop 💎</title>
+  <link rel="stylesheet" href="style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Cormorant+Garamond:wght@500&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="logo">💎 Diamond Luxury</div>
+    <nav>
+      <ul>
+        <li><a href="#">Trang chủ</a></li>
+        <li><a href="./cart.html">Giỏ hàng</a></li>
+        <li><a href="https://kimcuongcaohung.com/collections/day-chuyen-kim-cuong-nu/">Flash Sale</a></li>
+        <li><a href="https://kimcuongcaohung.com/lien-he/">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="slider">
+    <button class="prev">❮</button>
+    <div class="slides">
+      <img src="./image/banner1.png" alt="Banner 1">
+      <img src="./image/banner2.png" alt="Banner 2">
+      <img src="./image/banner3.png" alt="Banner 3">
+    </div>
+    <button class="next">❯</button>
+  </section>
+
+  <section id="products" class="product-list">
+    <h2>Sản phẩm nổi bật</h2>
+    <div class="product-grid">
+      <div class="product">
+        <span class="badge-new">Mới</span>
+        <img src="image/nhẫn.png" class="main-image" alt="Nhẫn" />
+        <div class="info">
+          <h3>Nhẫn Kim Cương Royal</h3>
+          <div class="rating"><span>⭐️⭐️⭐️⭐️⭐️</span></div>
+          <p class="price">250.000.000đ</p>
+          <!-- <button class="buy">Mua ngay</button> -->
+          <button class="buy expand-btn" onclick="toggleDetails(this)">Xem thêm</button>
+        </div>
+        <div class="product-detail">
+          <img src="image/nhẫn.png" onclick="switchImage(this)" />
+          <img src="image/nhẫn1.png" onclick="switchImage(this)" />
+          <img src="image/nhẫn2.png" onclick="switchImage(this)" />
+          <img src="image/nhẫn3.png" onclick="switchImage(this)" />
+        </div>
+      </div>
+      <div class="product">
+        <img src="./image/vòng tay.png" alt="Kim cương 2">
+        <div class="info">
+          <h3>Vòng Tay Elegance</h3>
+          <div class="rating"><span>⭐️⭐️⭐️⭐️⭐️</span></div>
+          <p class="price">180.000.000đ</p>
+          <!-- <button class="buy">Mua ngay</button> -->
+          <button class="buy" onclick="toggleDetails(this)">Xem thêm</button>
+        </div>
+        <div class="product-detail" style="display: none;">
+          <img src="./image/vòng tay.png" onclick="switchImage(this)">
+          <img src="./image/vòng tay 1.png" onclick="switchImage(this)">
+          <img src="./image/vòng tay 2.png" onclick="switchImage(this)">
+          <img src="./image/vòng tay 3.png" onclick="switchImage(this)">
+        </div>
+      </div>
+      <div class="product">
+        <img src="./image/vòng cổ.png" alt="Kim cương 3">
+        <div class="info">
+          <h3>Dây Chuyền Shine</h3>
+          <div class="rating"><span>⭐️⭐️⭐️⭐️</span></div>
+          <p class="price">300.000.000đ</p>
+          <!-- <button class="buy">Mua ngay</button> -->
+          <button class="buy" onclick="toggleDetails(this)">Xem thêm</button>
+        </div>
+        <div class="product-detail" style="display: none;">
+          <img src="./image/vòng cổ.png" onclick="switchImage(this)">
+          <img src="./image/vòng cổ 1.png" onclick="switchImage(this)">
+          <img src="./image/vòng cổ 2.png" onclick="switchImage(this)">
+          <img src="./image/vòng cổ 3.png" onclick="switchImage(this)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sale" class="countdown">
+    <h2>Flash Sale Đặc Biệt</h2>
+    <div id="timer">00:00:00</div>
+  </section>
+
+  <section id="contact" class="contact-form">
+    <h2>Liên hệ đặt hàng</h2>
+    <form onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="Họ và tên">
+      <input type="email" id="email" placeholder="Email">
+      <textarea id="message" placeholder="Nội dung..."></textarea>
+      <button type="submit">Gửi</button>
+    </form>
+    <div id="form-error"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Diamond Luxury. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ Hàng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div style="text-align: center;">
+    <h1>🛒 Giỏ Hàng</h1>
+
+    <div id="product-list">
+      <div class="product">
+        <span>Sản phẩm A - 100,000đ</span>
+        <button onclick="addToCart('Sản phẩm A', 100000)">Thêm 🛍️</button>
+      </div>
+      <div class="product">
+        <span>Sản phẩm B - 150,000đ</span>
+        <button onclick="addToCart('Sản phẩm B', 150000)">Thêm 🛍️</button>
+      </div>
+      <div class="product">
+        <span>Sản phẩm C - 200,000đ</span>
+        <button onclick="addToCart('Sản phẩm C', 200000)">Thêm 🛍️</button>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="cart-box">
+      <h2>Giỏ hàng (<span id="cart-count">0</span>)</h2>
+      <div id="cart-detail"></div>
+      <p><strong>Tổng tiền:</strong> <span id="cart-total">0đ</span></p>
+    </div>
+
+    <hr>
+
+    <div class="form-box">
+      <h3>Thông tin khách hàng</h3>
+      <input type="text" id="name" placeholder="Họ tên"><br>
+      <input type="email" id="email" placeholder="Email"><br>
+      <button onclick="checkout()">Thanh toán</button>
+    </div>
+
+    <div id="order-result"></div>
+  </div>
+
+  <script src="cart.js"></script>
+</body>
+</html>
